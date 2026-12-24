@@ -1,6 +1,6 @@
 (() => {
 const $=id=>document.getElementById(id), messages=$('messages');
-const API_URL='https://YOUR-WORKER-NAME.YOUR-SUBDOMAIN.workers.dev/api/chat';
+const API_URL='https://YOUR-WORKER-NAME.YOUR-SUBDOMAIN.workers.dev';
 let recognition=null,listening=false,wakeArmed=true,busy=false,restartTimer=null;
 const SpeechRecognition=window.SpeechRecognition||window.webkitSpeechRecognition;
 function status(text,active=true){$('statusText').textContent=text;$('statusDot').style.background=active?'#65f5d2':'#ffb86b';$('stateMessage').textContent=text==='LISTENING FOR WAKE WORD'?'Say “Hey Jarvis” to begin.':text;}
