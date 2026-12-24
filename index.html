@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#061426"><meta name="description" content="JARVIS — your personal voice-first AI assistant.">
+<link rel="manifest" href="/manifest.json"><link rel="icon" href="/icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/icon.svg"><link rel="stylesheet" href="/style.css">
+<title>J.A.R.V.I.S.</title>
+</head>
+<body>
+<main class="shell">
+<header><div class="brand"><span class="brand-mark">J</span><div><strong>J.A.R.V.I.S.</strong><small>PERSONAL INTELLIGENCE SYSTEM</small></div></div><div class="status"><i id="statusDot"></i><span id="statusText">INITIALISING</span></div></header>
+<section class="core-section"><div class="rings"><div class="ring ring-a"></div><div class="ring ring-b"></div><div class="ring ring-c"></div><div class="core"><div class="core-inner">J</div></div><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div></div><div class="greeting"><p class="eyebrow">SYSTEM READY</p><h1>At your service.</h1><p id="stateMessage">Say <b>“Hey Jarvis”</b> to begin.</p></div></section>
+<section class="conversation" aria-live="polite"><div id="messages" class="messages"><article class="message jarvis"><span class="speaker">JARVIS</span><p>Good evening. I am online and ready to assist. Say “Hey Jarvis” followed by your request.</p></article></div></section>
+<footer><div class="mic-indicator"><span class="pulse"></span><span id="micText">VOICE SYSTEM STANDBY</span></div><p>Voice recognition works only while this page is open and supported by your browser.</p></footer>
+</main><script src="/app.js" defer></script>
+</body></html>
