@@ -28,7 +28,7 @@ You need a Cloudflare account and Node.js/npm on a computer.
 Wrangler prints a Worker URL such as `https://jarvis-ai-api.your-subdomain.workers.dev`.
 
 ## 3. Connect frontend to backend
-Edit the `API_URL` constant near the top of `app.js` and replace the placeholder with your exact Worker endpoint plus `/api/chat`, e.g. `https://jarvis-ai-api.your-subdomain.workers.dev` (the worker accepts POST at its root; use the exact worker URL without /api/chat). Commit the change. The frontend automatically uses the configured endpoint.
+Edit the `API_URL` constant near the top of `app.js` and replace the placeholder with your exact Worker endpoint , e.g. `https://jarvis-ai-api.your-subdomain.workers.dev` (use the Worker URL only; do not add a path). Commit the change. The frontend automatically uses the configured endpoint.
 
 ## 4. Add to iPhone Home Screen
 1. Open the published GitHub Pages URL in Safari.
