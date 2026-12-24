@@ -12,9 +12,9 @@ A voice-first, blue holographic assistant interface. The static PWA is hosted on
 
 ## 1. Publish the website with GitHub Pages
 1. Open **Settings → Pages** in this repository.
-2. Under **Build and deployment**, choose **Deploy from a branch**.
-3. Select branch **main** and folder **/(root)**, then Save.
-4. Wait for GitHub Pages to publish. The site URL will be shown on that page, usually https://dhdbdbnsdn.github.io/jarvis/.
+2. Under **Build and deployment → Source**, select **GitHub Actions**.
+3. The included workflow automatically deploys the site whenever you push to `main`.
+4. Wait for the workflow to finish successfully. The site URL is https://dhdbdbnsdn.github.io/jarvis/.
 
 ## 2. Deploy the AI backend (Cloudflare Worker)
 You need a Cloudflare account and Node.js/npm on a computer.
